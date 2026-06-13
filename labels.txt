@@ -1,0 +1,7 @@
+0 Whitehead
+1 Blackhead
+2 Cystic
+3 Fungal
+4 Pustules
+5 Papules
+6 Healthy
